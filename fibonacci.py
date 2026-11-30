@@ -6,6 +6,10 @@ def fibonacci(n):
         a, b = b, a + b
 
 
+#
+# new comment here
+#
+
 if __name__ == "__main__":
     for i, value in enumerate(fibonacci(100)):
         print(f"{i}: {value}")
