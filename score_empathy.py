@@ -26,9 +26,10 @@ Outputs (in output_dir):
                         rating rescaled to 0-100, for audience comments and
                         for the author's own replies
     author_summary.csv  per-author averages across their videos
+    *.xlsx              Excel copies of the three files (via csv_to_excel.py)
 
 Needs an Anthropic API key in ANTHROPIC_API_KEY (or an `ant auth login`
-profile). Requires: pip install anthropic pydantic
+profile). Requires: pip install anthropic pydantic openpyxl
 """
 
 import csv
@@ -265,6 +266,11 @@ def main():
         w.writerows(summary)
 
     print(f"Wrote {video_path}, {summary_path} and {cache_path}")
+
+    # Excel copies of the three CSV files.
+    import subprocess
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                                 "csv_to_excel.py"), out_dir])
 
 
 if __name__ == "__main__":
