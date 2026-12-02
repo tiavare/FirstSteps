@@ -1,0 +1,11 @@
+1	6810595152038986758	clockworkchem	Literally lost re: finding new research to read without this channel.
+2	6799449528308515845	visitbooth906	Oh, so they used the MS2 packaging signal and these capsids bound random seqs anyway? Where the capsids from, engineered?
+3	6849510190178993158	60_secondscience	Yeah so I didn’t detail this but they actually started w virus-derived carriers w/out MS2 that bound more RNAs. Nanocage version was more specific
+4	6992775143432946694	cream_in_my_pants	This is awesome
+5	6731978595503293445	donald.xhuti	Exosomes!!!
+6	7152964471647306757	biomedicalresearcher	Thanks, nice video!
+7	6745460011311383558	kylor.l	So cool
+8	6832316641406190598	gaastu	Could this eventually be applied to organisms?
+9	6849510190178993158	60_secondscience	Paper link: https://www.cell.com/cell/pdf/S0092-8674(23)00689-X.pdf
+10	6949533290643620869	lilbaskets	This could enable real same-sample longitudinal gene expression studies very very cool
+11	6890748701225583622	baringer2	✨️little blebs✨️

@@ -1,0 +1,12 @@
+1	6949533290643620869	lilbaskets	Optically controlled protease and improving pore capture rates and i think we're there
+2	6949533290643620869	lilbaskets	More like a molecular pez dispenser
+3	7050090462619976709	teddyzartler	like molecular tweezers?
+4	6779291809862861830	sciencesiren	Just saw this paper! Such a cool application of nanopore technology
+5	7050090462619976709	teddyzartler	I'm not buying this. cool technology, but why do we need this? LC-MS has been doing this for years and is established in industry's eyes...
+6	6849510190178993158	60_secondscience	High throughput single cell proteomics someday! Perhaps combined with RNA readout? Would be 🤯
+7	7050090462619976709	teddyzartler	OK
+8	6623119745691926534	goldmattress	Nanopores promise unambigous amino acid resolution for whole proteins and their PTMs, with potentially much better lod, MS is not perfect
+9	6995985215575639045	amackintosh	Wow this is amazing. Sounds awesome for nanobots
+10	6666821652204650502	ilovebmo01	awesome
+11	297299472181538816	yazhini.nyc	@Shivansh Goyal
+12	6996138281046115334	kate__kush	Bruh I didn’t understand any of those words. Sentence sounded like a Harry Potter spell

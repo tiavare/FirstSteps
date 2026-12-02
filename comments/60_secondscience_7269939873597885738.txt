@@ -1,0 +1,20 @@
+1	7019281681077666822	hojit84726	finally something I'm interested in on TikTok
+2	7015965548908676102	stu_p_turtle	I’m too stupid to understand any of this 😔
+3	6954247678855529477	co.ob	Whatt this is such a cool paper
+4	6764591336022524934	raymeso	Almost a year in review… wow.
+5	6647685732096081926	nickjunes	Maybe this is a PLM not an LLM
+6	6836850517462270982	simaiinox	(I say this as someone doing research in bioinformatics in genomics but we're jealous because protein _has_ syntax in the sequence but DNA doesn't)
+7	6836850517462270982	simaiinox	proteins can def be considered a language since 1) they can be represented as a strong/sequence form 2) they have structured "syntax" in their own way
+8	6647685732096081926	nickjunes	Other machine learning is also predictive so calling it language seems unnecessary
+9	6849510190178993158	60_secondscience	The model is trying to predict the next “word” in a sense, idk I think the analogy is apt
+10	6647685732096081926	nickjunes	It’s machine learning but I think they are using the term language because it’s a buzz word now
+11	6836850517462270982	simaiinox	the number of sequences is large, so it's still a large language model
+12	918169	normalizetherapy	This is so cool 😱🥰
+13	6878906189251560454	boofer1995	Ty. Curious if I could use this. Had a unique variant missense of unknown significance. Glutamine to arginine replacement in SDHD protein.
+14	6849510190178993158	60_secondscience	You could see what it predicts, they have a web portal https://huggingface.co/spaces/ntranoslab/esm_variants
+15	297299472181538816	yazhini.nyc	@Shivansh Goyal
+16	6950731105382335494	lre287	😁😁😁
+17	6890748701225583622	baringer2	thought you said MLM and I was ready to wage war 😂
+18	6770157467143062534	mynameisheffy	Facts
+19	6849510190178993158	60_secondscience	Paper link: https://www.nature.com/articles/s41588-023-01465-0
+20	6709257359133033478	ezii101a	oh God thought you said MLM
