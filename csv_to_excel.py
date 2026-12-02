@@ -40,7 +40,7 @@ def convert(value, column):
     if column in TEXT_COLUMNS or value == "":
         return value
     try:
-        return int(value)
+        return float(value) if "." in value else int(value)
     except ValueError:
         try:
             return float(value)
