@@ -9,7 +9,7 @@ Output file is named after the URL, e.g.
     -> 60_secondscience_7202658854109269290.txt
 
 Each line is tab-separated:
-    <sequence number>\t<user id (@handle)>\t<comment text>
+    <sequence number>\t<numeric user id>\t<@handle>\t<comment text>
 
 If TikTok refuses anonymous requests, copy the Cookie header from a logged-in
 browser session into the environment variable TIKTOK_COOKIE and re-run.
@@ -74,8 +74,9 @@ def clean(text):
 
 
 def user_of(c):
+    """Return (numeric user id, @handle)."""
     u = c.get("user") or {}
-    return u.get("unique_id") or u.get("uid") or "unknown"
+    return u.get("uid") or "unknown", u.get("unique_id") or "unknown"
 
 
 def fetch_replies(video_id, comment_id):
@@ -131,7 +132,8 @@ def main():
                 continue
             seen.add(cid)
             count += 1
-            f.write(f"{count}\t{user_of(c)}\t{clean(c.get('text'))}\n")
+            uid, handle = user_of(c)
+            f.write(f"{count}\t{uid}\t{handle}\t{clean(c.get('text'))}\n")
             if count % 100 == 0:
                 print(f"  {count} comments...", file=sys.stderr)
 
