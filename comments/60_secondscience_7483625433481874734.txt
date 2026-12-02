@@ -1,0 +1,70 @@
+1	6879897806380319749	msulica	“Tunable to sample needs” means they don’t have any solutions but they’d looooooove to work with you and spend your funding on figuring it out
+2	6810855720474739717	rlonthemove	Yuuuuppp 🤣 spatial companies also doing that as we speak 😆
+3	6743610174945264646	benzaldeide	@Matilde Invitti 🪐
+4	7119473130054599726	ellieemmy3	Ehh, i don't think it's a game changer unless cost is lower. Or if long reads...but I don't see that. Agreed with your point of native DNA/RNA
+5	6766068399204402181	dr_nick_	It’s going to be a huge competitor to illumina, but not to Oxford nanopore
+6	6906905070153335813	foxy____grandpa	Yeah it just feels weird to me idk how much I trust the base calling
+7	7011313142521168901	etdragon4	Supposedly it can do up to 1000bp reads. To me it seems like it could be a bit of a game changer for WGS if all the claims are true.
+8	6849510190178993158	60_secondscience	I agree. It seems pretty similar to existing methods, only a big advantage if you have time pressure which is prob rare. But I’m always in favor of more competitors in the space!
+9	7011567079961494533	lostinthedistance__	I cant think of any circumstance where sequencing time is the limiting factor tbh
+10	6849510190178993158	60_secondscience	Ok interesting, I would assume quicker is better but curious how much it’s worth translated into dollars?
+11	6766068399204402181	dr_nick_	Sequencing time is absolutely key in almost all clinical usage—quicker answers is always better
+12	6849510190178993158	60_secondscience	I would think only in NICU in very rare cases
+13	6889907722121233414	yupitsfeeyona	nanopore always slips on repeat bases 😔
+14	6600697466864517125	capybara.jpg	Roche then further has to adapt the basecaller to recognized these alternative bases. But there is no limit to just recognize four bases.
+15	6600697466864517125	capybara.jpg	The sequenced polymer with the sbx method is synthesized by a polymerase. The prep could be adjusted to use multiple modified complementary bases, this would vary the signal of a repetitive stretch.
+16	6766068399204402181	dr_nick_	That isn’t true and also especially isn’t true for expandomers
+17	6600697466864517125	capybara.jpg	You could use a mixture of different expandable complementary bases per base.
+18	6624464375775232005	joshua.morris123	is it possible you could do an even more layman explanation, as it sounds interesting but I still have no idea what half the words mean
+19	6815399837938336773	supermario0919	I didn’t understand anything; and I am a molecular biologist,…maybe give more mechanistic info?
+20	6849510190178993158	60_secondscience	https://youtu.be/G8ECt04qPos?si=qwwNevQ2O_iwimhF
+21	6849510190178993158	60_secondscience	Yeah sorry I didn’t explain the chemistry much bc this video was primarily for Twitter where I posted alongside Roche’s chemistry explainer - I can point you to their vid
+22	6741774042707428357	silversdad	Why has speed been an issue? Maybe for same day clinical diagnostics. But we really want non-amplification methods to eventually capture epigenetic states with nucleosome occupancy relevant for diseas
+23	6849510190178993158	60_secondscience	Yes, for same day clinical diagnostics - I assume this is why their presentation seems to orient toward that
+24	6767141967634662406	kazookidxxx	Maybe some people suffering from genetics disease need prompt treatment for life?
+25	6736859055933424646	dzhao8	Yeah really doubt that will shake up the game. NGS is accurate and relatively fast and if you want fast application Nanopore is good enough these days. Unless they can go longer.
+26	6849510190178993158	60_secondscience	Yup. NGS will be fast enough for most applications. SBX will prob never get read lengths like nanopore, they seem to struggle to get above a couple thousand np
+27	6884320508583379973	itzsteveeee	It is hard for me to see how beneficial this could be if the only difference between illumina is speed especially when this sounds like its gonna cost some labs especially academic ones a hefty fee
+28	7235600171462263810	hasibujaman	@msulica:“Tunable to sample needs” means they don’t have any solutions but they’d looooooove to work with you and spend your funding on figuring it out
+29	6744450970463454213	rabidrapunzel	Thank you for this summary!
+30	6752939676095038470	amitchgo	i first thought this was satire about a nanopore knockoff
+31	7089731753849537542	s0lidman	How do they determine the accuracy?
+32	6617927633135599621	domcanzonelover911	Very informative video, thank you
+33	6796272459382621190	misho9000	I don't know anything about genome sequencing, but this looks very interesting to explore. Thanks for the nice video 👍 I'll be skipping sleep tonight 😅
+34	6849510190178993158	60_secondscience	Haha love that energy
+35	7339755472913777670	s.i.titul322	hii
+36	7204441398241133573	xasannuurmaxamed60	good my sister
+37	6879897806380319749	msulica	Any details on the lab footprint? Might be an advantage for smaller labs if they can create an XXS footprint while maintaining high read counts
+38	6849510190178993158	60_secondscience	I didn’t see size info, but I’d be surprised if it’s smaller than the promethION
+39	6748064234435920901	__doc_martin__	Roche is always late in the game.
+40	6749466105909249030	nina_peters87	could you please explain a bit more about how it works?
+41	6911392857149817861	hgpdnaeu	@president of space technology:lab student Play music nucleotides DNA RNA protein. sonification . because old music boring. it's like reading the same book over and over. put science higher up please.
+42	6901402836586300421	e___m___k	Could you give some examples of practical application of the technology please?
+43	6765454220966020101	jacobsjuggernaut	TCEs and short read. what's their analysis like? PGx diagnostic is my guess for their target. long reads are more fab right now. NP bby..
+44	6943277067156997126	nachoman_randysavage	I have no idea what any of these means bit i watched the whole thing.
+45	6719528209069835270	zhmz01	How does it compare to ONT’s rapid sequencing kit in terms of price?
+46	6849510190178993158	60_secondscience	We don’t know price yet :(
+47	6931547747997680645	doc_biology	cool
+48	6970885330279908358	asdf_g04	Goober
+49	7297591586668413995	iamashfaqswiss	Just want to know what is your field of study? Molecular biology? Genetics? Biochemistry?
+50	7285003289238062086	phyu.phyu.htwe32	🥰🥰🥰
+51	7400114672017703941	amir.dr.mawak.abuj	🥰🥰🥰
+52	6804567105321731074	quellangorin	❤️❤️❤️
+53	7106183190583723014	hith72_ahmed	🥰🥰🥰
+54	7368874219339826182	warkhata5	🥀🥀🥀
+55	6970648347216921601	kamran.bashir01	😳😳😳
+56	7330302604062229509	muneeb.gujjar981	😏😏😏
+57	6970648347216921601	kamran.bashir01	😳😳😳
+58	7118813194798040069	mariatu7069	🥰🥰🥰
+59	7492369373753459719	mane33498	😁
+60	6687898439479542789	tinyhorses	🙏🙏🙏
+61	7512865592270275616	justfacts.official	If you liked that, wait until you see what I discovered today: a fact that sounds like science fiction, but is 100% real. 😳 👉 @justfacts.official
+62	6624179242303815686	williamnagle9	Using this alongside CRISPR would be insanely useful
+63	6766068399204402181	dr_nick_	SBX is going to challenge illumina in the clinical market, but it’s not challenging Oxford nanopore despite the name. This is PCR based and so doesn’t have any of the base modification information
+64	6766068399204402181	dr_nick_	When 454 wasn’t working for clinical Roche abandoned it immediately
+65	6766068399204402181	dr_nick_	They are going to make it expensive and go after clinical tests in a big aggressive way
+66	6960398630906168326	buzz.bio	Honestly it’s crazy the polymerase can incorporate these monsters 😳
+67	6849510190178993158	60_secondscience	I know! I’m amazed they managed to get it to work & with seemingly good fidelity too
+68	6999593331274580998	chris_tofu_chan	brick by brick 🥰
+69	6797965191776666630	nathy_pathy	NGPS (P for pore?)
+70	7447873118209049642	itsponder	You have a beautiful brain.

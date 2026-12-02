@@ -1,0 +1,55 @@
+1	6769315522946434054	tikzz128	Not a new abx but a whole new CLASS of abx?? That’s incredible news
+2	6678262981224514565	tatetheeegreat	What’s the class going to be called?
+3	6914333374917297157	s.joe21	Tethered macrocyclic peptides
+4	6743017143970841605	bostonjungle	GPTmycins or Intellibiotics 😜
+5	6795982882357593093	themustardmann	That’s unbelievably interesting!! I’m going to school so one day I can do this exact type of research
+6	7047529875414205445	enemonsieur	what does score mean?
+7	6944278535399179269	charlie_dippins	guessing it's the output of the AI, it's just a value the model assigns that we hope can inidicate anti bacterial effects
+8	6829428525842826246	marcopantoja5	have to look into the specifics for this study, but generally you could score based on how fast a portion of the colony is neutralized given a standard dose size
+9	6855686414429635589	alabooosh	Giving them a score based on how effective they are. Allows them to compare the efficacy of the different compounds
+10	6836632491114628101	bordercollieeevee	After finishing the stanford graph neural networks course, I was thinking about using GNNs to invent new sugar molecules
+11	6836632491114628101	bordercollieeevee	They all have different pros and cons to each individual so having more to choose from allows people to have more tailored diets/recipes imo
+12	7289123944056161312	danielbackov	what do you think about allulose?
+13	7263176965422892074	thrustvectordata	HOLY CRAP SHE DROPPING GEMS ON AI MACHINE LEARNING PROCESS BACKPROPAGATION
+14	6764591336022524934	raymeso	Will it work on TB?
+15	6644623078217924613	vitaminbclub	no, it’s a pretty narrow spectrum antibiotic which is good
+16	6759887007319917574	mw4213	I would love it if they waited a year until I’m done with step 3 so I don’t have to memorize more antibiotics
+17	6647685732096081926	nickjunes	How do they decide what size of a piece they use from the original compound to test? What if it’s 2 different parts of the compound working together?
+18	6546138287604973569	your.fav.pharmacist	Hoping for no off-target effects 👀 the structures don’t look super like anything I can think of on first glance
+19	6827697890464334854	cornelcojocaru7	Can be provided the link or doi of the paper?
+20	6707376889559008261	l_onno	I’m not sure I’m ready to trust GMO abx?
+21	6872812273363059718	arokiji	Is This related to the new Class inhibiting the Lpt system?
+22	6872812273363059718	arokiji	This is insane! Then ill have to catch up😬 Im working on LptB2FG so i was stunned at the beginning of the year
+23	6849510190178993158	60_secondscience	No it’s different! This one is for gram positive & that one is gram negative specific. Big few weeks for antibiotics!
+24	6681042566974030853	kodylarson5	some body tell senku
+25	7297591586668413995	iamashfaqswiss	Are you a molecular biologist or geneticist or biotechnologist?
+26	6912996975584953349	laughterinlight	Yes! This paper was very cool. Happy to see it.
+27	6813451486418617349	alflazz	beautiful 👌
+28	6924124094791615493	laurenkarr	sweet! thanks for sharing 👑
+29	7225327060204995590	cookiethedog_yk	Surprisingly simple structures.
+30	7279189420715590661	nysxrock	please coukd you facilitate us the DOI of the paper in the comments?
+31	7507800061121709078	thenanahawah	incredibly amazing! 🤍
+32	7133401602111472682	ctrl.alt.paste	I wonder how it impacts our physiology in practice.
+33	7397956792588420138	pedro.diaz6518	😁
+34	7105533759215436842	_b1gdaddy1	😳😳😳
+35	6816408311178085381	rajazahid_143	🥰🥰🥰
+36	7456866303451989034	mya0764	😍😍😍
+37	7236970825015755822	noelone73	😂
+38	6800811378234049541	kifayatkhan729	🥰
+39	6748774176750093318	tom.tt2026	💯
+40	6840184255058838534	sufferingfromrealness	@Zainab
+41	6800811378234049541	kifayatkhan729	🥰
+42	6945101165957612549	justanotherkinase	every year there's a paper claiming a new class of antibiotics. the first that I remember that used ML to do so is this: https://pubmed.ncbi.nlm.nih.
+43	6930043211168941061	cyalaettner	Didn’t know Jim Collins (corresponding author) was doing AI work. I took a syn bio/gene circuits class w him in undergrad. He’s an absolute genius.
+44	7302711428795991045	jessica.shen1	this sounds great
+45	7003624957298246661	jvanname	Shall we use the enantiomers of this against the mirror bacteria?
+46	6815706990565704710	spamzy4l	This is exactly why I became a scientist. Can’t believe we’re living in this age.
+47	6945836445934339077	warviewproductions	We good ✊🏿✊🏿✊🏾
+48	7138707056337945605	cs34768	Has it anything to do with the WHO asking for a friend
+49	6788375555815015429	aiden.mol	I’m so excited for this technology, I’m going into grad school for pharmacology and want to research new drugs to treat mental health issues and I think this could be an incredibly helpful tool
+50	7225473542020056106	osc.fernando.h	Now explain Coscientist the “AI Lab partner”
+51	6813044663601054726	p4trykg	Lets hope this class will have more success in getting to market than previous attempts at target-based antibacterial drug discovery
+52	6808812574626661382	mia_stellar	what do you think about using viruses and bacteria against each other? could it be a new promising method so we don't need to rely as much on antibiotics?
+53	6614539827856195589	jorge.physics.phd	Very cool! Modern ML is changing the game
+54	6614539827856195589	jorge.physics.phd	@Professor Nixy 🔭
+55	6949940428754830342	mandolin_sunrise	Interesting. Bacteria are now using AI to get their strain evolved into a stronger bacteria strain? 😉

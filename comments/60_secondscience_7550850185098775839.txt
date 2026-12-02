@@ -1,0 +1,18 @@
+1	7056910289371120645	oysterpuff	I think this is cool, but I do think the anti-RNA/genomics attitude is a bit overstated. I still think protein sequencing is going to be very important soon, but it’s such new and unscalable still (even after this). I’m still excited though!
+2	7056910289371120645	oysterpuff	To be clear, I’m excited to do that. I just wonder what tools need to be created for that to even be possible…
+3	7056910289371120645	oysterpuff	Oh absolutely. People have founded entire labs on studying e.g. just actin filaments. Genomes have the convenience of having a single underpinning logic. Proteins are so much harder, but there’s so much complexity to uncover. The question is if we can probe that at scale…!
+4	6849510190178993158	60_secondscience	Oh yeah I’m just hamming it up, I do gene regulation stuff so I love RNA. But I do think for many applications you’d rather have protein over RNA!
+5	6820085535542002693	lilnasfutureex	IMO aptamer-based approaches which will ultimately be read out by sequencing is gonna beat this out
+6	6820085535542002693	lilnasfutureex	Base Pair Biotechnologies is definitely trying to scale up their aptamers, right now for westerns and immuno (apta-?) fluorescent. I’ve also seen a paper on structure switching aptamers to detect metabolites, that release a short sequence to show presence of metabolite read out by sequencing!
+7	6849510190178993158	60_secondscience	Is someone working on proteome-wide aptamer design? That would be cool, would love to read more about it
+8	6733656671434146821	51_leo	The mass spec tagging just seems like a nightmare; the tag fragmenting would sauce any isotopic differences.
+9	7185925439201641478	_quutio	protein supremacy (I do not understand RNAomics a single bit, sincerely a biochemist,)
+10	6956421203909837830	softcorecornboy	I love gene regulatory networks! But I feel like I always get the question of “is this actually influencing the protein” which is so so fair. I hope this becomes accessible!!
+11	6819136618822714374	ruj0k	Thank you for this informative video!
+12	6810595152038986758	clockworkchem	I love everything Asimov press puts out — nothing but bangers (especially recently)
+13	7122246603509236782	ianisfun	Yeah idk where Asimov Press came from but I’ve been reading them from the start and they’re killer
+14	7235835303793017862	eeeeeeeeeeeeeeyyyy	Did you use Alphafold?
+15	6665355804675440646	bbb33nnn	Fascinating
+16	6833223547217871877	johnbibernotbeiber	nobel prize laureate level?
+17	6849510190178993158	60_secondscience	The Asimov press essay: https://press.asimov.com/articles/proteomics
+18	6761233703827112966	parabrachialnucleus	You’re like 20% there to convincing me of anti-RNA propaganda

@@ -1,0 +1,26 @@
+1	6983241795607364613	dry.ice.udel	This could be huge. Did they look into off target mutations? I’ve always though CRISPRs big issue was off target changes
+2	6778568275552797702	user6621439828142	At first glance, this seems really similar to the bridge recombinase system from the Hsu group. I would be interested to see a head to head comparison of the two
+3	6971554772419953669	mirkosmansion	how come the paper has been under review 3 years?! (says „submitted in 2022“ at the top left:)
+4	6729234613866660869	chill2000s	Published in nature main, which it is notoriously difficult to do probably a number or revisions during the review process. If it’s something like bulk rnaseq or something that can take 6months alone to get the data for you can see how this quickly adds up
+5	6849510190178993158	60_secondscience	Uhhhh great question lol wow didn’t notice that
+6	6759441216737510405	h_p_soviet_sauce	How does this compare to technologies like Twin Prime Editing
+7	6646050947435331589	thugtato	Do you know who is researching this?
+8	6710431508072858630	itsmagicrl	I still think the issue lies in lack of understanding of rna transcripts. Without mass knowledge of what dna controls these transcripts, the therapeutic application is so limited
+9	6991732424867365915	good.boy1145	Your videos are very beautiful.
+10	6882363556776772610	hal_jordan_truther	Are you personally developing your own gene editing technique?? You made a lot of videos on other ones so I got curious.
+11	6834177560973771781	genome_editor	Shout out to Barbara McClintock!
+12	6781236291226289157	dicemtg	can you help with DNA cryptography, as a Math guy I'd like to work this topic more but I have no bio background. what's your thoughts on the research?
+13	6883716103799243782	achilles31415	What are your thoughts on pd1 x vegf bispecifics?
+14	6997970112556991493	sirvulp_ha	can you check a little about the bridge recombinanases and genome editing?
+15	6960230129672340481	khoaalamee	holy shiet. I know for one that crispr cas9 approach can cut very precisely but only 1% chance to make desired insertion. Imagine pairing with the transposon, this would be game-changing.
+16	6913444966535955462	kamiksee	Is this some sort of literature meating 😭 Nahhhhhhhhhh I was chillinggggggg 🥲😂
+17	6566990174256824325	hugmat.jpg	Thank you so much for these reviews!!
+18	6687898439479542789	tinyhorses	🙏🙏🙏
+19	7467461500874097669	maarish768	❤️
+20	7498516666163774469	rick.black.holes	🥰🥰🥰
+21	7475604958051271681	sharoonranhawa	😁
+22	7475604958051271681	sharoonranhawa	🥰
+23	7498516666163774469	rick.black.holes	😁😁😁
+24	7475604958051271681	sharoonranhawa	🥰
+25	7065118146667545605	got2bgood	👍
+26	6849510190178993158	60_secondscience	Link to the paper: https://www.nature.com/articles/s41586-025-08877-4#Sec10

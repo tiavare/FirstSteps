@@ -1,0 +1,19 @@
+1	6728421983811961861	microbialsoup	Amazing! 🧬🔬
+2	7029964176794600453	mandearfear	I recognised some of those words.
+3	6753350650686555141	randomronalds	is the lab integrating itself with any neural network models for this optimization process?
+4	6849510190178993158	60_secondscience	This was seemingly rational design - they mutated a residue to a positively charged one to improve DNA binding. Actually v similar to what arbor did in their 2022 paper
+5	7122246603509236782	ianisfun	Your videos are awesome! Can you intro the topic at a lower level/provide more context?
+6	6849510190178993158	60_secondscience	Thanks! Noted🙂
+7	6725883526170641413	fascinatedbyfungi	Very cool, thanks for the info
+8	6759441216737510405	h_p_soviet_sauce	Yooooooo
+9	7250395930338608171	specter0929	Nanotech 🔥
+10	6783434202391561222	sfvmtv	thank you for specifying that it was genome editing in living organisms 😂
+11	7245123104203703302	user97971733681583	🖤🖤🖤
+12	7245123104203703302	user97971733681583	🖤🖤🖤
+13	7245123104203703302	user97971733681583	🥰🥰🥰
+14	7448518764344476673	ali.arslan1520	🥰🥰🥰
+15	7245123104203703302	user97971733681583	🥰🥰🥰
+16	7434502395080229943	rahmamahad2pp	👍
+17	6849510190178993158	60_secondscience	Link: https://www.biorxiv.org/content/10.1101/2025.01.29.635576v1
+18	6883716103799243782	achilles31415	Hasn’t AAV struggled to be therapeutically relevant? Duration of effect has been pretty poor. Thinking of valrox in heme
+19	6849510190178993158	60_secondscience	It def has worked well for other things, seems better for post-mitotic target cells - like luxturna & zolgensma have nice duration of effect. Yeah huge bummer about roctavian tho

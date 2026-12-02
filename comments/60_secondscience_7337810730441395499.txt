@@ -1,0 +1,26 @@
+1	6765288423176864773	deenert	Aren't enzymes also proteins?
+2	6849510190178993158	60_secondscience	No, they don’t - 2nd line of the abstract says “these ribozymes operate independently of proteins”
+3	6849510190178993158	60_secondscience	Not always! Though the vast majority are proteins, RNAs can also be enzymes
+4	7058995068102837294	jeffprobst317	Your content rocks. Please keep it up. Nice to zoom through science ideas on here
+5	6849510190178993158	60_secondscience	🙏
+6	7052344739043427333	mathias_rahbekborre	Very coll! I wonder how widespread this kind of ribozyme is. As a bioinformarics guy it could be fun to try and find similar sequences.
+7	6849510190178993158	60_secondscience	Totally, I’m sure there’s lots more to discover
+8	6983241795607364613	dry.ice.udel	Love the content and your journal club skills are top tier
+9	6810595152038986758	clockworkchem	No comments—just so cool.
+10	6980726250981704709	skippergrey	explain the future potential to me, like I'm five.
+11	6623119745691926534	goldmattress	Wow this is huge, lots of people are going to jump on this. I think Jinek/Allain labs would probably excel at this together
+12	6725883526170641413	fascinatedbyfungi	Ribozymes are ready for the limelight
+13	6762213132778980358	mr.kresse	Remnants of the RNA-World ?
+14	6849510190178993158	60_secondscience	Yes they mention this in the paper!
+15	6946239434258580485	nobody3_2595	I get it how it works but at the same time how do they know the specific part they have to cut?
+16	6849510190178993158	60_secondscience	The HYER’s RNA is complementary to a specific DNA sequence & will cut there when it binds, similar to CRISPR & it’s guide RNA
+17	6830337680229204993	tabledthoughts	this looks very promising!
+18	7292580936641643563	the1_shiva	Oooh… 😳 research lookin good rn
+19	6739212414258807809	random.mutation	Makes sense
+20	7193306990423344171	ampersan_1_	Ayyoooo that’s actually cool 😎
+21	6931263241307423749	ledavidmende	everyone 🗣🗣🗣 a 2nd gen editing mechanism has been released
+22	7279189420715590661	nysxrock	now we can go HYER in the gene editing industry
+23	6970885330279908358	asdf_g04	Nerd
+24	6849510190178993158	60_secondscience	ya
+25	7250395930338608171	specter0929	Humanoids come thither
+26	6774805878061270021	splish_a_roo	🎶 CAN YOU TAKE ME HYER 🎶

@@ -1,0 +1,42 @@
+1	6903715213180306438	neuroboz	How do you make the recoded tRNAs?
+2	6820904895773393925	egg_ambassador77	Yes, I only discovered how codon usage can effect gene expression it’s a super interesting especially in an evolutionary context. This is all speculation on my part but I thought it might be a way to dampen gene expression in a targeted way over multiple generations without committing to total deletion of the gene. I thought about it as transcription factors being an on/off switch for a light whereas the codon usage shift to rarer codons is the plug being removed from the socket. I was thinking in vitro evolution set up might be able to give us more information on the mechanism i.e. how and why they would alter codon usage instead of just relying on the classical methods of gene regulation.
+3	6903715213180306438	neuroboz	No, Super clear. Thank you! The codon usage issue is interesting. I’ll have to look up this literature. (I realized after seeing this post that I have no knowledge about how one could make E.coli make tRNAs for synthetic amino acids).
+4	6856286083032204294	favoritesin0	No, that was great. I was wondering how they'd get the tRNA to make a novel amino acid. So I really appreciated you discussing it.
+5	6820904895773393925	egg_ambassador77	They haven’t actually done that in this study as far as I can tell from scanning the paper. They replaced alternate codons with a synonymous codon. So instead of having TAG and TAA as stop codons all the instances of TAA in the genome have been changed to TAG so you’ve freed up TAA to denote something else that you decide, whether that’s a synthetic amino acid or something else. They did that for 7 alternate amino acids. With regard to synthetic tRNAs these are usually derived from other species of bacteria or archaea and normally have some sort of mutation that still allows them to have specificity for the synthetic amino acid while still being able to interact with the ribosome. There was a paper describing this by Anderson et al. 2004 published in PNAS. I will say though there’s still a lot of kinks to be worked out - codon usage helps control global gene expression. For example if you have a rare codon, the translation rate is slowed because there’s less of the associated tRNA with the correct anticodon and thus the polypeptide chain takes a longer time to be synthesised. A researcher I work with found that certain strains of the bacteria we work on undergo mutations in certain stress conditions and they mutate their start codon from the optimal AUG to the rarer GUG, and he showed that you had less functional protein produced from that gene in those mutants as well as decreased transcription of the gene itself. You can see that in the paper OP is talking about, they made over 100,000+ alterations to the genome and their resulting bacteria grows 4x slower than the WT and has a drastically altered global gene expression profile as well. But in the context of protein manufacturing a slow growing strain isn’t always a drawback but slow growth does impact stress resistance and if you’re using E. coli that can cause them to upregulate RpoS (the general stress response sigma factor), which theoretically could induce increase mutation rates & you definitely don’t want that in a manufacturing environment. Sorry for the super long reply lmk if anything wasn’t clear.
+6	6903715213180306438	neuroboz	Of course, but how do you make the bacteria produce the non-traditional aminoacyl tRNA so you can make proteins with novel amino acids?
+7	6820904895773393925	egg_ambassador77	You change the genetic sequence at the region that encodes for the tRNAs.
+8	6802288416710476806	tederic	this is insane for biotechnology
+9	6844943072365134853	linds1ay	what would be a reason the e. coli didn’t accept the change, if these codons are synonymous?
+10	6849510190178993158	60_secondscience	Yeah it’s super interesting! Mostly it seems to be bc of regulatory regions within the coding sequence, esp at the start of genes
+11	6768502841072026630	milothewoof	I’m a college student about to Molecular Biology and I’ve been watching you for years! Pls never stop… you somehow explain complex topics in such a condensed eloquent form, I’m obsessed dude
+12	6849510190178993158	60_secondscience	Aw thanks!
+13	6862987603408864262	fredoccine_7	This can already be done with purified ribosomes and translational machinery, but having a convenient E. coli we can grow/basically keep all of our current protocols opens up the possibilities for others to do work on proteins with non-canonical amino acids. SICK!
+14	6849510190178993158	60_secondscience	Yes, & easier to do large volume protein production!
+15	6962904719715304454	tianaaustel	Wow science!!
+16	6849510190178993158	60_secondscience	I made this video just for u
+17	6903590956030280709	cmbofeng	How long until we can have fluorescent snot?
+18	6923449143202546694	tlhologelo_tm	where can I get the article?
+19	6825522878558389254	maxmunchow	Until someone convinces the ethics board to crispr some babies again😂
+20	6765323485981869062	smo0vbr4in	Absolutely insane — but just as amazing!!!
+21	6717815605015200774	granolaconsumer	i use a single TRNA removal with an exotic amino acid to encode a phosphorylation!! so cool to hear about this!
+22	6665355804675440646	bbb33nnn	Mind blowing
+23	6687023010925216774	cammm.txt	this is some really impressive work, i work with cancer genetics so i’m not well versed in this field but i can tell from my little knowledge that this is a very incredible feat
+24	6634902829222019078	ruairik132	So so glad im studying genetics and genomics ❤️❤
+25	6910115328988496901	easygamergirl_animations	anyone else worrying that mutations wont be silent anymore?
+26	6845421031889421318	totoriton	Very interesting!! 👏👏
+27	7073929941628552234	linecar716	That is so cool!
+28	7443852967037404193	naturebasedtherapies	Why though we don’t need added rna proteins
+29	6881329350358025221	wallymd	Excellent overview 🙏
+30	6627343942840352774	cam_fearn	Algorithm
+31	6735864116302758917	ukemeonline	this deserves the attention that AI is getting
+32	6815538342903383046	8gxe	Is there is any updates on this study?
+33	7558191281228481569	polglop1	No hate, I assume it is Ai if it has no real background and thus ignore all information related to the video no matter how credible sounding
+34	6849510190178993158	60_secondscience	This doesn’t involve AI?
+35	6752009099846566918	markvmark0	Cordon usage is old news
+36	6606357733904547846	rayylad	Bacteria that are resistant to viruses sound dangerous. Bacteriophages are one of the last possible defenses against antibiotic resistant bacteria
+37	6606357733904547846	rayylad	Sure, but other strains using the same technology may not be so benign.
+38	6849510190178993158	60_secondscience	Yes but 1) these are non pathogenic E. coli strains, 2) they are less fit from all this engineering and 3) they are (at least now) still susceptible to antibiotics
+39	6843231218113659909	ttorzillo	Super E Coli that is impervious to viral infection, including bacteriophages? What could go wrong?
+40	6849510190178993158	60_secondscience	Yeah you can still kill these with antibiotics, and they are less fit than the orig strain (4x slower growth)
+41	6776818643109381126	yassslaypssypopexplosion	I mean, CRISPR was discovered as a bacterial immune response to viral infection before it was used for genetic editing and look at all the good it's done, this could be great too!
+42	6776737051590378501	lloydbiggestfan	aw hell nah, they codon optimized my e coli

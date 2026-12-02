@@ -1,0 +1,7 @@
+1	7058790360914363397	adambarlev	That's great... The CT DNA lab down the hall from me had to go to great lengths to detect stuff and was always fighting against contamination
+2	6866590599831782405	whowouldhavethought2026	Great news!
+3	6648627776558235653	stardustinspace	Cool! Is it PCR based or sequencing? Wouldn't the anyibody just get denatured during PCR when it's heated?
+4	6849510190178993158	60_secondscience	the antibody is just going into the bloodstream to protect the DNA, so once you’ve extracted DNA you no longer need the ab
+5	6626125845415641093	dannyyou4	is this fda approved?
+6	6849510190178993158	60_secondscience	no
+7	6944090103518675973	dartangian	Wooow, can't wait!

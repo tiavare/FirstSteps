@@ -1,0 +1,29 @@
+1	6970885330279908358	asdf_g04	Bad news: almost everything else
+2	7142317481075065898	phalindrome	not sure how i got on bio tok but keep me here
+3	6762280871652262918	charbramlett	What were the factors that distinguished responders and non-responders?
+4	6849510190178993158	60_secondscience	They define responders as ppl developing a “high magnitude T cell response” to the vax, which is basically just do they detect neoantigen-specific T cells with their assay
+5	6740033820139701253	maheart4xadia	...not be the dominant clones at the treatment stage
+6	6740033820139701253	maheart4xadia	Sometimes the cancer is missing the antigen presenting proteins as a result of the loss of the one of the HLA alleles. Tumor subclones that express the neoantigen at the sequencing stage might...
+7	6617465832955084805	buffbenj	50/50 chance ain't bad, but N=16 means little
+8	6849510190178993158	60_secondscience	Yes. Have to see further phase data for sure.
+9	6642252531920535558	user9329217976922	I just heard of a similar treatment, but instead of T-cells, the patient’s own natural killer cells were used. This obviated the need to culture the pt’s T-cells saving very valuable time.
+10	6752009099846566918	markvmark0	This was my study at my masters in 2005 but I didn't get good results then
+11	6921528691307791365	beachbright	Amazing!!!
+12	6883716103799243782	achilles31415	😳😳😳
+13	6687898439479542789	tinyhorses	🙏🙏🙏
+14	6767141967634662406	kazookidxxx	Wow that’s great news!!!!
+15	6810595152038986758	clockworkchem	Breaking life sciences news GOAT. Really encouraging results. Currently slow but Infeel like this hasa better chance of scaling efficiently compared to like CAR-T therapies (?)
+16	6849510190178993158	60_secondscience	Yeah, I wanna learn more about the manufacturing process for small batch mRNA but it’s got to be more scalable than cells, right?
+17	6898893981071410181	einstein1904	Thanks for the hope filled news! 🙂
+18	6877317323884528646	meowamine	So personalized medicine means personalized to the tumor😂😂😂
+19	6821638278527353862	peamumla	And how much does the drug cost 30 40, 50 grand a month?
+20	6849510190178993158	60_secondscience	Too much, I’m sure :(
+21	6867702423931536389	shhh_000_	Is the regimen in the millions of dollars per patient?
+22	6849510190178993158	60_secondscience	Someone told me the sticker price would be ~400k. Not certain that that’s correct. But then who knows how much insurance would cover
+23	7299709635015115818	vgmlr	Cancer is a genetic cellular degenerative state and can not be cured or prevented by medicinals and it is disconcerting that medical practitioners inherently elate to pharmaceutical solutions.
+24	7299709635015115818	vgmlr	Curing disease that causes cellular deformation is not a cancer drug --> which is my point. Cancer is not curable. Consequence of disease is not curable (despite misinformation i.e. myocarditis).
+25	6849510190178993158	60_secondscience	Not all cancers arise from genetic predisposition. And there’s a difference bt removing genetic risk and curing a tumor w drugs - which is most def a thing
+26	7299709635015115818	vgmlr	All consequences of inherent genetic failure -- a literal question asked by physicians when diagnosing cancer, "does your family have a history of..." You can not cure predisposition, only defer.
+27	6642252531920535558	user9329217976922	Choriocarcinoma, acute lymphocytic leukemia, Hodgkin’s disease, some lymphomas, testicular cancers…
+28	7009085209615369221	beats.ai	Thirding as a scientist making these treatments
+29	6849510190178993158	60_secondscience	…what

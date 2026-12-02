@@ -1,0 +1,68 @@
+1	7086842328629642286	appleuser67333527	My PhD research is on my FYP page help
+2	6726880311412458501	alana10101010	my grad school research is on my fyp HELP
+3	7018010917561926661	mason2222222222222222222	You ate this
+4	6890531124590838789	themicrobescientist	Could this be used for something like prions?
+5	6620630008471781382	anesthesiabot	These are what I want to study in grad school
+6	6890531124590838789	themicrobescientist	You are not alone lol!!
+7	6714851304496645125	sassy_rvt	I’m so glad I’m not the only one that does this. I get so excited to ask questions sometimes 🤣
+8	6890531124590838789	themicrobescientist	Never mind, just needed to finish the video. So freaking cool!
+9	235954696824487936	caleb.c04	Are IDPs typically hydrophilic ? Hydrophobic disordered regions wouldn’t be entropically favorable right?
+10	235954696824487936	caleb.c04	Hydrophobic regions can’t interact with water hence hydrophobic, water is everywhere in cells and the environment. Because these regions can’t interact with water, water must create a “barrier” around it . Think of it like surface tension, water cannot interact with the air so water forms interactions with itself at the top surface, this is “ordered water” and life tends to disorder as disorder is favorable dG=dH - TdS. Which is why you have the hydrophobic effect which squeezes proteins smaller to 1. Create favorable VDW interactions and 2. To decrease the surface area = decrease the amount of ordered water needed to surround the protein
+11	6783106305172816901	gringocentral0205	can u explain to me why.... I'm confused
+12	6849510190178993158	60_secondscience	Correct!
+13	7063599342270039086	thanaparis	done with generative AI! see, this is what I mean when I tell people AI is already pushing forward science to areas that were previously inaccessible
+14	6856829376160695302	electricspaceman	Yeah, this is exactly the kind of stuff that AI should be used for. Not things like handling customer service so corps can fire more people. 🙁
+15	6761233703827112966	parabrachialnucleus	Well…that’ll greatly help the lab I was in in my UG years 😂
+16	6849510190178993158	60_secondscience	Lol right it’s like why do any work now when it’ll be way easier in 2 years🙃
+17	6767141967634662406	kazookidxxx	Did you say where the article was published?
+18	6849510190178993158	60_secondscience	Nature! https://www.nature.com/articles/s41586-025-09248-9
+19	6931547747997680645	doc_biology	what do u do in/for the Baker Lab?
+20	6931547747997680645	doc_biology	yes, even the vids I make now, having fun, takes forever. it not appreciated until u do it urself.
+21	6849510190178993158	60_secondscience	It’s so time consuming 😩
+22	6931547747997680645	doc_biology	I love it. me too but not enough. been slackin'.
+23	6849510190178993158	60_secondscience	Oh I’m not in the baker lab, I just talk about cool science :)
+24	6998907418131235845	jeremy.phd	as someone who worked on a protein with an IDR, I can say these are the *most frustrating* and *infuriatingly incredible* molecules a person can study.
+25	6617826682270498822	diejonia	This is my undergraduate research! So glad to see IDPs and LLPS on tik tok.
+26	6836880514642756613	zachhamilton14	Baker labd needs to do their own research! Lol
+27	7384341028852089902	y33tos	insane! keep the science coming 🫡
+28	7042053947096368133	boujeeroch	I did my PhD in IDPS!!!
+29	6722277164237423621	sleepypluto	Love this!! Been trying to consume more science content 💕
+30	7274601559740335136	jeong_ba_reum	oh man biotech is improving leaps and bounds
+31	6803154026441081862	creepwalker	I’m so happy your content is in my stream 🥰
+32	6735864116302758917	ukemeonline	protein ai stuff is the coolest thing happening in academia
+33	6765323485981869062	smo0vbr4in	Absolutely amazing
+34	6779251101414982662	nalstrubelj	Thats so cool
+35	6617780750488338438	smolerich	My one and only published paper credit is on IDPs in p53 protein !!
+36	6854021598305338373	stevenengelbretson	I work in the Marcotte lab as an undergrad and love to hear exciting news in the field, definitely following for more updates!
+37	6734473207016227846	nicotinecitrate	It's like a protein-conjugated PROTAC, that's pretty sick
+38	7019281681077666822	hojit84726	this is so cool ! 😎
+39	6751595599206597638	bootybigboi	This is exciting, but designing useful drugs this way will be difficult as the peptide-based ligands are quickly metabolized in vivo, no? I’m curious about implications for drug discovery, possibly taking advantage of more novel delivery systems like nanospheres!
+40	7002365767979500549	goldendou1	Thanks!!!! I’ve never heard of this
+41	6802365370306511877	prismane_	love the graphics, fantastic video
+42	6677212487769965574	kennylikeswriting	interesting
+43	6781236291226289157	dicemtg	I have a year left of my masters In math but would love to do a PHD in biology after reading so many papers over the years (never taken bio in my life). Doing bio-computing would probably be the easiest transition. Almost chose to work on bio-memory using fractals but didn't. Not sure I would get into any program or how id come up with a research plan without all the bio background.
+44	7040973507316515846	billcarley233	Smart post! 👍👍
+45	6729190142345643014	garrett_koerth	Me going on TikTok to take a break from studying biochem and this is the first thing that comes up
+46	7225473542020056106	osc.fernando.h	so does p53 and other transcription factors with an IDR fall into this category?
+47	6623916487588839430	playboizeenan	Ma’am, I’ve only taken Ochem 2…😭
+48	6764500129975223301	shadowswimmer	OMG I need this for my dysfunctional proteins
+49	6832872959146345478	chasincam80	is this computational or in vitro?
+50	7043449089976091649	arjunavijayanayagam	Amyloid plaques? Could this be used with amyloid plaques
+51	6927295570886673414	michaelpasquale1	I'm a fan of their work! I've been using ProtienMPNN and LigandMPNN for my current project and its been great!
+52	7114124856699372586	chokeberrii	@davidgonzalez1787 ty this is so cool!
+53	7392776037928895530	kimbosliceanddice2	Are these binders ligands or proteins?
+54	6849510190178993158	60_secondscience	Both!
+55	6721748014074168325	chelseagichuki	as someone abt to start my masters in bioinformatics the models for this seem so interesting ❤️would love to read more abt this
+56	6613729143593205766	.tequila0	🥰🥰🥰
+57	68276299709956096	stinkybutt1004	😳😳😳
+58	6613500766601789446	iamyourlag	😳😳😳
+59	242532908748558336	uhm.yeah6	Am I crazy, or could this be used to cure Prion disease… (idk anything about biology just know prions are misfolded proteins)
+60	6849510190178993158	60_secondscience	Haha at least you had the patience to stay for the whole video!
+61	242532908748558336	uhm.yeah6	Nevermind… I need to learn patience😅
+62	6964348749619872773	nanoputian_doc	Wait it was the Baker lab that did this? Oh shoot they’re going crazy (in a good way)
+63	6849510190178993158	60_secondscience	They are PUMPING out papers
+64	6849809900564284422	rezlen6	this.. this whole thing.. it seems like gibberish.. anything you don't understand can "chaotic" or even "disordered", but a protein interacts electromagnetically with it's environement, and it being "disordered" is a matter of not understanding the order.
+65	6962916147839173638	qthemuzik	wake me up when they figure out a way to reduce the immunogenicity of these designed proteins
+66	6660475505584046086	elgrobertson	HUGEEEEE
+67	6832316641406190598	gaastu	Sounds like a potential vaccines/antibiotics level breakthrough.
+68	6970885330279908358	asdf_g04	Haut nerwd

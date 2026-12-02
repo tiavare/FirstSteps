@@ -1,0 +1,11 @@
+1	6708184422359680006	joshbeane22	I thought molecular glues were specifically used to describe targeted E3 Ligase degradation via a linkerless molecule with two protein specific warheads, one of which being the E3 ligase
+2	6708184422359680006	joshbeane22	In my opinion, if that was the case, there wouldn’t be a distinction in the medicinal chemistry literature between molecular glues and PROTACs. There’s distinction between the two.
+3	6849510190178993158	60_secondscience	That’s one version, but the term applies to any case in which two proteins are brought together via a compound. Don’t think being linkerless is a requirement
+4	6880405832493614086	dr.mgaak	I don't get it, does the drug recruit CDK9 or the drug affects BCL6 which then in turn recruits CDK9? Because if the former is correct then the drug just does the old thing and a second thing, right ?
+5	6880405832493614086	dr.mgaak	thank you for the video, Im a physicist so biology is terra incognita for me yet still it's very interesting ❤️
+6	6849510190178993158	60_secondscience	The former, yeah I suppose it technically does the old thing as well but that is not the therapeutic mechanism, recruiting CDK9 is the key which they show in another figure
+7	6900807668967293958	injectramenintomyveins	Doesn’t sound specific
+8	7036196198805881861	chris_from_the_pnw	🥰🥰🥰
+9	6883716103799243782	achilles31415	Can you talk about m4 receptor agonists?
+10	6843122787206317062	mariogj1987	Yeah I read this, it’s honestly very exciting, let’s hope it will hold up meaningfully in clinical setting (decrease mortality)
+11	6770836052330284038	intruderjoe	cool

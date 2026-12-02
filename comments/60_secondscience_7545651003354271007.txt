@@ -1,0 +1,32 @@
+1	6810595152038986758	clockworkchem	🔥🔥🔥The scicomm GOAT of the life sciences discussing THEIR OWN RESEARCH 🔥🔥🔥
+2	6849510190178993158	60_secondscience	🙏🙏
+3	6817168983310582790	geo_geo76	Amazing! I would never have guessed that RT would work so efficiently for so many different RNA sequences
+4	6849510190178993158	60_secondscience	It’s just a polydT RT! The selectivity for RNA targets comes in the PCR in the droplets
+5	6673287209721119750	fratboyian	We love a methods paper
+6	6849510190178993158	60_secondscience	Methods > biology 🤫
+7	6778568275552797702	user6621439828142	Congrats on the paper! I showed this to my computational genomics prof at Berkeley and we're going to cover it as a class!
+8	6849510190178993158	60_secondscience	Woooow cool!!
+9	7019281681077666822	hojit84726	this is so fascinating ( I didn't understand anything )
+10	6949533290643620869	lilbaskets	Ah this is great. Worked in the gene editing space for last decade and being stuck with calling single cell variants off cDNA / ATAC suuucked
+11	6807494591831950341	quarvantine	Insane. We were searching for a method like this years ago so we could perform a ‘variant’ screen in iPSC-derived neurons. This is a total gamechanger. Congratulations and thank you!
+12	6954393728987890693	uhhhhwhhat	This is awesome! Congratulations!!
+13	6662421151699206149	uh.oh.uh.oh	AWESOME
+14	6879425558112601094	jbrainz	Girl how the hell are you so damn smart?
+15	6931374758803375110	thanuka_tk	This is very useful!
+16	6765323485981869062	smo0vbr4in	I LOVEEE THIS
+17	6665355804675440646	bbb33nnn	Incredibly interesting
+18	6748962496264946694	you_its_me_nc	Nice work! Love your content.
+19	6706286111512544262	mod.jaws	Very cool :)
+20	6625264743882702853	cartercole.com	So cool 😎
+21	6737043617993720838	underscoregabs	this is so cool
+22	6930688991285085185	eplmrs8	Fire
+23	6917955920967533573	catppuccinliv	This is so cool!! congratulations on the paper!!
+24	7685804777934029837	bloodlinepeptides	Highlighting the reverse-transcription step before the droplets makes the workflow much easier to follow. Great to hear the method from one of its authors.
+25	6767438340297229317	bumm_peach	😂😂😂
+26	6765610889251079173	oceanfeeler	🔥🔥🔥🔥🔥
+27	7311251318520349701	john_clintons	Hi how are you doing? you are beautiful and intelligent. please if you don't mind can we chat privately.
+28	6815300619957715973	globalcycleanalysis	Can someone just cure HIV, HSV, EBV, CMV, and all the other chronic viruses by just removing the DNA ? Like dayum, we have the technology but it’s so slow
+29	6849510190178993158	60_secondscience	There is a company that is trying this actually… so far it’s not working very well, can’t reach every cell it needs to 😕
+30	6815300619957715973	globalcycleanalysis	Can’t someone use a virus that breaks DNA sequence from another virus to reproduce?
+31	6849510190178993158	60_secondscience	I haven’t heard of a virus that does this, curious what you’re referring to? Anyway I’d think delivery to all requisite cells would still be a technological hurdle
+32	6849510190178993158	60_secondscience	So yeah we kind of don’t have the technology

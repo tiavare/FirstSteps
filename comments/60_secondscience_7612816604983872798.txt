@@ -1,0 +1,29 @@
+1	6807127224489116678	dagdoug_mahdi	how does it know when to stop producing CRISPR
+2	67642402647261184	fieldtripbeaver	When crispr is in the cell it does the cut or insertion and then runs out of valid target sites (they’re specific to their guide RNA). CRISPR will naturally degrade over time due to transience of RNA
+3	6849510190178993158	60_secondscience	It’ll stop once the DNA that encodes it degrades
+4	8412873	azurebevops	Yeah I played Resident Evil, no thanks
+5	8412873	azurebevops	You did? 🥀
+6	7369919181259015211	midwit333	Bro failed English
+7	8412873	azurebevops	What
+8	6972270707053265925	duamutef_	Exactly my thought xD
+9	7369919181259015211	midwit333	Why extend healthy lifespan instead of not because of a video game
+10	6690513504333628421	anxiouscryptiddreamenby	So basically just like a virus works
+11	6981299046397363205	dfb_33_	Very interesting. Can you drop the link to this paper?
+12	6849510190178993158	60_secondscience	The link gets folded but lemme try again here: https://www.biorxiv.org/content/10.64898/2026.01.13.699115v1
+13	7017449533434414085	squidance45	What are the safeguards? How do you stop the delivery cells from continuing to make the delivery packages after the therapeutic effect has been reached?
+14	6849809900564284422	rezlen6	I have dealt with this conceptually before.
+15	6849809900564284422	rezlen6	there are better methods.
+16	6888011220101153798	jflynn1207	good, I've been worrying about this
+17	6872087142098732037	zhangj8203	bro reinvented viruses lmao
+18	6900807668967293958	injectramenintomyveins	Are are assuming they are producing the full cassette which we’ve detected they do not. Also commercial gene therapys isn’t even making 100% full cassette deliverables.
+19	6996336952299881478	ironic_water1	That is really cool
+20	7002365767979500549	goldendou1	Thanks!
+21	6834786555849720838	dnordon	Nice
+22	6843250253094405126	bob_the_builder610	This seems like a bad idea
+23	7291745302968337454	collakjh5rh	uhuh, this is what viruses do.. 😅
+24	6939198114923217926	abdiabdiabdix3	🤔 Man made virus sort off... hmmm
+25	6766237022015587334	i_5_am	Gag is a virus derived envelope protein that encourages vesicle budding (we already make vesicles, this just makes it faster) they are also making the cells produce the cargo (desired plasmid) its basically by luck that both the dna and the vesicle unite and are released, but it’s not a virus
+26	6721944876752012294	nickrysn	Viruses that don’t replicate are used extremely frequently in biology research
+27	6849510190178993158	60_secondscience	Like a virus that doesn’t replicate, yea
+28	6751228595409110022	expendibleone	so they made a virus...
+29	7058811636281263150	burfdurbur	No.
