@@ -1,0 +1,26 @@
+1	6795982882357593093	themustardmann	100% coolness and 0% application, of course Nature published it
+2	6620445569162739718	karl.marxs.bank.account	Just because you don't understand it, doesn't make it useless 🥰
+3	6620445569162739718	karl.marxs.bank.account	There are millions of possible applications for this, it's as revolutionary as RNA time vaults. The combination of both could be a game changer
+4	6804718808331420677	imliterallyjustalex	rna time vaults also aren’t revolutionary. The capture efficiency is atrocious (3.16%). Nevermind that if you look at the supplement the claim that “it’s only biased to exclude mitochondrial genes and lncRNAs” is really stretching the truth
+5	7012056567227270149	luke_bio	computational design is a pile of shite for dynamic systems and well biology is dynamic
+6	7575168720403645453	homolicorn	Completely untrue… there are a huge number of successful applications of computational design including de novo…
+7	7012056567227270149	luke_bio	no it's not computational design cannot design biology from the ground up because that relies on understanding protein-ligand interaction (we struggle here), protein post translational modifications (don't bother we won't be able to model every single phosphorylation, methylation, acetylation, glycosylation) not possible and then you'd have to model shuttling which again is impossible. Post translational state determines how the protein interacts. Anyone who says AI will solve this is lying
+8	6927295570886673414	michaelpasquale1	I wouldnt say we are under utilizing computational protein design i would say its still just very new and people are still learning how to use it. I've successfully used ProteinMPNN ajd LigandMPNN to make previously insoluble proteins soluble while maintaining activity albeit it is reduced RFdiffusion3 on the other hand is something I am still trying to learn how to use there is a steep learning curve to these programs
+9	6820085535542002693	lilnasfutureex	Surely this is cell lines as of rn no?
+10	6849510190178993158	60_secondscience	They also put it in an AAV and delivered to mouse brain!
+11	6825745691022705670	emyremy610	How interesting! With the time scale I wonder how it would be effective for recording spiking activity of neurons? You’d need much higher temporal resolution on the scale of micro to milli seconds, not minutes
+12	6849510190178993158	60_secondscience	For sure - don’t think this version of it would work well for that, although mayyyybe if the spikes were bursty and infrequent? That’s not gonna be common tho
+13	7442892074822190102	cedarshaw	it's like tree rings.
+14	6672778374228870150	paninipresslover	omg. you can probably also use it to see when certain cells will respond to certain stressors or certain chemicals when exposed (ie: when does xyz chemical cause ABC response, and maybe the dose!)
+15	6849510190178993158	60_secondscience	Yes!
+16	7378407581062497313	amelia.c789	How can anyone not love biology!!! Wow so cool thanks for sharing
+17	6615233242659438597	oscarward5	Computational modeling will change scientific research forever, we are only just getting started
+18	7017108628092290053	potatoeshmoe	cool stuff
+19	21198183	bjorktanked	this is so cool. i cant really imagine how this would interfere with regular phyisological function in the cell either, so this is freaking amazing
+20	6849510190178993158	60_secondscience	It doesn’t look like it did too much, at least in the first couple days of it forming! The particle gets huge tho, so at some point it likely becomes problematic
+21	7186200833566245894	userzxt8ocyyj5	I’ve seen the limitations of these ideas before… the problem these kinds of add on systems have is that it doesn’t guarantee every unit is equally updated meaning other assemblies might be half complete or skip a label and then you end up with only the largest assemblies being correct with a lot of incorrect smaller units that missed 1-(n-1) events. It’s the biggest limitation in gene and protein printing when you manually add bases that only have a 99% chance of accepting +1 base. It adds up over time and a small percent of your sequences are shorter than the full sequence
+22	6849510190178993158	60_secondscience	It looked in this case like every cell produced just one really fast-growing particle, and also tagged layers look v uniform, so seems like the lattice building was really efficient. Do you have some papers in mind tho? Would be curious to read!
+23	6765323485981869062	smo0vbr4in	This is incredible
+24	6682755251085280261	alphabit_0.1	This is AI,
+25	6677686671112209414	porterslat	Imagine a future where they put these in a persons brain to record their exact thoughts 😀
+26	6838938170353042437	sungmo_hong	new computational techniques are so fucking remarkable and highlights interdisciplinary creativity. Did you see the recent paper published in Nature where they use am adversarial AI to essentially train what consciousness looks like or not?
