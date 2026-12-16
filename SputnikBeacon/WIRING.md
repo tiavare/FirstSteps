@@ -1,7 +1,7 @@
 # Sputnik Beacon: breadboard wiring guide
 
 Arduino Uno + Si5351 breakout. An AM radio tuned to **1000 kHz** hears a 1 kHz "beep-beep" (0.3 s on, 0.3 s off).
-Schematic: `SputnikBeacon_schematic.png`.
+![Schematic](SputnikBeacon_schematic.png)
 
 ## Parts
 
@@ -89,3 +89,7 @@ Keep these leads short. Long leads make extra unwanted coupling.
 | Beeps are weak | Move the radio closer, lengthen the antenna (3 m max), or turn the radio's antenna so it's broadside to the wire |
 | Hear the beep at 3000 kHz too | Check that C2, C3 and L1 are fitted with short leads |
 | Another station is on 1000 kHz | Change `AM_FREQ_HZ` in the sketch (e.g. `1610000UL` for 1610 kHz) |
+
+## Printing this guide
+
+Open `WIRING.html` (in the same folder) in your web browser and press **Ctrl+P**, or print `WIRING.pdf`.
