@@ -4,6 +4,8 @@ Press **1** on the kit's IR remote to start the fan. Press **2** to stop it.
 
 ## Wiring
 
+![Wiring diagram](wiring.png)
+
 ### IR receiver module
 
 | Module pin | Uno pin |

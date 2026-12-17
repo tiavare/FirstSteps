@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="960" viewBox="0 0 1400 960" font-family="Arial, Helvetica, sans-serif">
+<rect width="1400" height="960" fill="#fff"/>
+<text x="700" y="38" text-anchor="middle" font-size="26" font-weight="bold" fill="#222">IR Remote Fan — Wiring</text>
+<rect x="60" y="60" width="300" height="840" rx="14" fill="#1b6fa8" stroke="#0d3f63" stroke-width="3"/>
+<text x="190" y="470" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">Elegoo</text>
+<text x="190" y="506" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">Uno R3</text>
+<rect x="45" y="140" width="40" height="70" fill="#c0c0c0" stroke="#555"/><text x="40" y="180" text-anchor="end" font-size="13">USB</text>
+<text x="345" y="116" text-anchor="end" font-size="17" font-weight="bold" fill="#fff">D11</text>
+<rect x="354" y="104" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<text x="345" y="176" text-anchor="end" font-size="17" font-weight="bold" fill="#fff">5V</text>
+<rect x="354" y="164" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<text x="345" y="336" text-anchor="end" font-size="17" font-weight="bold" fill="#fff">D5</text>
+<rect x="354" y="324" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<text x="345" y="386" text-anchor="end" font-size="17" font-weight="bold" fill="#fff">D3</text>
+<rect x="354" y="374" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<text x="345" y="636" text-anchor="end" font-size="17" font-weight="bold" fill="#fff">D4</text>
+<rect x="354" y="624" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<text x="345" y="886" text-anchor="end" font-size="17" font-weight="bold" fill="#fff">GND</text>
+<rect x="354" y="874" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<rect x="1000" y="80" width="200" height="180" rx="8" fill="#2b2b2b" stroke="#000" stroke-width="2"/>
+<circle cx="1135" cy="170" r="42" fill="#111" stroke="#555" stroke-width="3"/><circle cx="1123" cy="158" r="10" fill="#444"/>
+<rect x="994" y="104" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<text x="1016" y="115" font-size="14" font-weight="bold" fill="#fff">Y</text>
+<rect x="994" y="164" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<text x="1016" y="175" font-size="14" font-weight="bold" fill="#fff">R</text>
+<rect x="994" y="224" width="12" height="12" fill="#ffd54a" stroke="#333"/>
+<text x="1016" y="235" font-size="14" font-weight="bold" fill="#fff">G</text>
+<text x="1100" y="285" text-anchor="middle" font-size="17" font-weight="bold">IR receiver module</text>
+<text x="1100" y="305" text-anchor="middle" font-size="13" fill="#555">Y = S/OUT,  R = +/VCC,  G = −/GND</text>
+<polyline points="366,110 994,110" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="366,170 994,170" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="994,230 960,230 960,880" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<rect x="650" y="300" width="140" height="410" rx="6" fill="#333" stroke="#000" stroke-width="2"/>
+<path d="M705,300 A15,15 0 0 0 735,300" fill="#fff" stroke="#000" stroke-width="2"/>
+<text x="720" y="515" text-anchor="middle" font-size="22" font-weight="bold" fill="#fff" transform="rotate(-90 720 515)">L293D</text>
+<line x1="628" y1="330" x2="650" y2="330" stroke="#999" stroke-width="5"/>
+<text x="656" y="335" font-size="12" fill="#fff">EN1,2</text>
+<text x="646" y="322" text-anchor="end" font-size="12" fill="#444">1</text>
+<line x1="790" y1="330" x2="812" y2="330" stroke="#999" stroke-width="5"/>
+<text x="784" y="335" text-anchor="end" font-size="12" fill="#fff">VCC1</text>
+<text x="794" y="322" font-size="12" fill="#444">16</text>
+<line x1="628" y1="380" x2="650" y2="380" stroke="#999" stroke-width="5"/>
+<text x="656" y="385" font-size="12" fill="#fff">IN1</text>
+<text x="646" y="372" text-anchor="end" font-size="12" fill="#444">2</text>
+<line x1="790" y1="380" x2="812" y2="380" stroke="#ccc" stroke-width="5"/>
+<text x="784" y="385" text-anchor="end" font-size="12" fill="#888">IN4</text>
+<text x="794" y="372" font-size="12" fill="#444">15</text>
+<line x1="628" y1="430" x2="650" y2="430" stroke="#999" stroke-width="5"/>
+<text x="656" y="435" font-size="12" fill="#fff">OUT1</text>
+<text x="646" y="422" text-anchor="end" font-size="12" fill="#444">3</text>
+<line x1="790" y1="430" x2="812" y2="430" stroke="#ccc" stroke-width="5"/>
+<text x="784" y="435" text-anchor="end" font-size="12" fill="#888">OUT4</text>
+<text x="794" y="422" font-size="12" fill="#444">14</text>
+<line x1="628" y1="480" x2="650" y2="480" stroke="#999" stroke-width="5"/>
+<text x="656" y="485" font-size="12" fill="#fff">GND</text>
+<text x="646" y="472" text-anchor="end" font-size="12" fill="#444">4</text>
+<line x1="790" y1="480" x2="812" y2="480" stroke="#ccc" stroke-width="5"/>
+<text x="784" y="485" text-anchor="end" font-size="12" fill="#888">GND</text>
+<text x="794" y="472" font-size="12" fill="#444">13</text>
+<line x1="628" y1="530" x2="650" y2="530" stroke="#999" stroke-width="5"/>
+<text x="656" y="535" font-size="12" fill="#fff">GND</text>
+<text x="646" y="522" text-anchor="end" font-size="12" fill="#444">5</text>
+<line x1="790" y1="530" x2="812" y2="530" stroke="#ccc" stroke-width="5"/>
+<text x="784" y="535" text-anchor="end" font-size="12" fill="#888">GND</text>
+<text x="794" y="522" font-size="12" fill="#444">12</text>
+<line x1="628" y1="580" x2="650" y2="580" stroke="#999" stroke-width="5"/>
+<text x="656" y="585" font-size="12" fill="#fff">OUT2</text>
+<text x="646" y="572" text-anchor="end" font-size="12" fill="#444">6</text>
+<line x1="790" y1="580" x2="812" y2="580" stroke="#ccc" stroke-width="5"/>
+<text x="784" y="585" text-anchor="end" font-size="12" fill="#888">OUT3</text>
+<text x="794" y="572" font-size="12" fill="#444">11</text>
+<line x1="628" y1="630" x2="650" y2="630" stroke="#999" stroke-width="5"/>
+<text x="656" y="635" font-size="12" fill="#fff">IN2</text>
+<text x="646" y="622" text-anchor="end" font-size="12" fill="#444">7</text>
+<line x1="790" y1="630" x2="812" y2="630" stroke="#ccc" stroke-width="5"/>
+<text x="784" y="635" text-anchor="end" font-size="12" fill="#888">IN3</text>
+<text x="794" y="622" font-size="12" fill="#444">10</text>
+<line x1="628" y1="680" x2="650" y2="680" stroke="#999" stroke-width="5"/>
+<text x="656" y="685" font-size="12" fill="#fff">VCC2</text>
+<text x="646" y="672" text-anchor="end" font-size="12" fill="#444">8</text>
+<line x1="790" y1="680" x2="812" y2="680" stroke="#ccc" stroke-width="5"/>
+<text x="784" y="685" text-anchor="end" font-size="12" fill="#888">EN3,4</text>
+<text x="794" y="672" font-size="12" fill="#444">9</text>
+<text x="835" y="535" font-size="13" fill="#888">pins 9–15</text><text x="835" y="552" font-size="13" fill="#888">not used</text>
+<text x="720" y="740" text-anchor="middle" font-size="14" font-weight="bold">L293D (top view, notch up)</text>
+<polyline points="366,330 628,330" fill="none" stroke="#1565c0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="366,380 628,380" fill="none" stroke="#8e24aa" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="366,630 628,630" fill="none" stroke="#00897b" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="812,330 880,330 880,170" fill="none" stroke="#d32f2f" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="880" cy="170" r="6" fill="#d32f2f"/>
+<rect x="455" y="455" width="90" height="100" rx="12" fill="#b0bec5" stroke="#455a64" stroke-width="3"/>
+<text x="500" y="515" text-anchor="middle" font-size="30" font-weight="bold" fill="#263238">M</text>
+<rect x="425" y="502" width="30" height="6" fill="#555"/>
+<ellipse cx="425" cy="477" rx="9" ry="26" fill="#4fc3f7" stroke="#0277bd" stroke-width="2" transform="rotate(0 425 505)"/>
+<ellipse cx="425" cy="477" rx="9" ry="26" fill="#4fc3f7" stroke="#0277bd" stroke-width="2" transform="rotate(120 425 505)"/>
+<ellipse cx="425" cy="477" rx="9" ry="26" fill="#4fc3f7" stroke="#0277bd" stroke-width="2" transform="rotate(240 425 505)"/>
+<circle cx="425" cy="505" r="7" fill="#0277bd"/>
+<text x="440" y="587" text-anchor="middle" font-size="15" font-weight="bold">Fan motor</text>
+<polyline points="520,455 520,430 628,430" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="520,555 520,580 628,580" fill="none" stroke="#6d4c41" stroke-width="4" stroke-linejoin="round"/>
+<path d="M628,480 H598 M628,530 H598 M598,480 V572 A8,8 0 0 0 598,588 V622 A8,8 0 0 0 598,638 V880" fill="none" stroke="#222" stroke-width="4"/>
+<circle cx="598" cy="530" r="6" fill="#222"/>
+<polyline points="628,680 616,680 616,790 700,790" fill="none" stroke="#ef6c00" stroke-width="4" stroke-linejoin="round"/>
+<rect x="700" y="765" width="210" height="80" rx="6" fill="#455a64" stroke="#222" stroke-width="2"/>
+<text x="805" y="803" text-anchor="middle" font-size="15" font-weight="bold" fill="#fff">Power supply module</text>
+<text x="805" y="823" text-anchor="middle" font-size="13" fill="#fff">jumper set to 5V</text>
+<text x="708" y="783" font-size="12" fill="#ffcc80">+5V</text>
+<text x="852" y="840" font-size="12" fill="#ddd">GND</text>
+<polyline points="880,845 880,880" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="366,880 960,880" fill="none" stroke="#222" stroke-width="6" stroke-linejoin="round"/>
+<circle cx="598" cy="880" r="6" fill="#222"/>
+<circle cx="880" cy="880" r="6" fill="#222"/>
+<circle cx="960" cy="880" r="6" fill="#222"/>
+<text x="660" y="905" text-anchor="middle" font-size="14" font-weight="bold">GND (all grounds joined)</text>
+<text x="985" y="380" font-size="17" font-weight="bold" fill="#222" xml:space="preserve">Notes</text>
+<text x="985" y="404" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">• On the breadboard, put the L293D across the center gap</text>
+<text x="985" y="428" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">  with the notch facing LEFT (a quarter turn from this view).</text>
+<text x="985" y="452" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">  Pin 1 is then bottom-left.</text>
+<text x="985" y="476" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">• Motor power comes from the power supply module,</text>
+<text x="985" y="500" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">  not from the Uno 5V pin.</text>
+<text x="985" y="524" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">• The power module GND must connect to the Uno GND.</text>
+<text x="985" y="548" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">• The two motor wires can go either way round;</text>
+<text x="985" y="572" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">  swapping them reverses the blade direction.</text>
+<text x="985" y="596" font-size="14" font-weight="normal" fill="#222" xml:space="preserve">• Wire hops (  ⌒  ) mean the wires cross without touching.</text>
+<line x1="985" y1="650" x2="1025" y2="650" stroke="#d32f2f" stroke-width="5"/><text x="1035" y="655" font-size="14">5V from Uno (logic)</text>
+<line x1="985" y1="674" x2="1025" y2="674" stroke="#ef6c00" stroke-width="5"/><text x="1035" y="679" font-size="14">5V from power module (motor)</text>
+<line x1="985" y1="698" x2="1025" y2="698" stroke="#222" stroke-width="5"/><text x="1035" y="703" font-size="14">GND</text>
+<line x1="985" y1="722" x2="1025" y2="722" stroke="#6d4c41" stroke-width="5"/><text x="1035" y="727" font-size="14">Motor wires</text>
+<line x1="985" y1="746" x2="1025" y2="746" stroke="#2e7d32" stroke-width="5"/><text x="1035" y="751" font-size="14">IR signal</text>
+<line x1="985" y1="770" x2="1025" y2="770" stroke="#1565c0" stroke-width="5"/><text x="1035" y="775" font-size="14">Speed (enable)</text>
+<line x1="985" y1="794" x2="1025" y2="794" stroke="#8e24aa" stroke-width="5"/><text x="1035" y="799" font-size="14">Direction A</text>
+<line x1="985" y1="818" x2="1025" y2="818" stroke="#00897b" stroke-width="5"/><text x="1035" y="823" font-size="14">Direction B</text>
+</svg>
