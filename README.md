@@ -1,4 +1,6 @@
 # FirstSteps
+I’m learning how to use GitHub.
+
 
 Arduino projects for the Elegoo Uno R3 Super Starter Kit. Each folder is one sketch
 (open the `.ino` file inside it with the Arduino IDE).
