@@ -3,8 +3,8 @@
   Board: Elegoo Uno R3 (Super Starter Kit)
 
   Parts used from the kit:
-    - HC-SR04 ultrasonic sensor        (detects the train)
-    - 28BYJ-48 stepper + ULN2003 board (moves the gate arm)
+    - HC-SR04 ultrasonic sensor         (detects the train)
+    - SG90 servo                        (moves the gate arm)
     - 2 red LEDs + 2x 220 ohm resistors (alternating crossing lights)
     - Active buzzer (optional bell)
 
@@ -14,10 +14,9 @@
     2. Gate stays down as long as the train is seen.
     3. After the sensor has seen nothing for CLEAR_DELAY_MS, the gate rises.
     4. If a train shows up again while the gate is rising, it goes back down.
-
-  The gate must be in the UP position when the board powers on
-  (the stepper has no position sensor; power-on position = "up").
 */
+
+#include <Servo.h>
 
 // ---------------- Pins ----------------
 const int TRIG_PIN   = 7;
@@ -25,37 +24,29 @@ const int ECHO_PIN   = 6;
 const int LED_A_PIN  = 4;
 const int LED_B_PIN  = 5;
 const int BUZZER_PIN = 3;
-const int STEPPER_PINS[4] = {8, 9, 10, 11};   // ULN2003 IN1..IN4
+const int SERVO_PIN  = 9;
 
 // ---------------- Settings (tune these) ----------------
-const int  DETECT_DISTANCE_CM  = 10;    // train closer than this = detected
+const int  DETECT_DISTANCE_CM   = 10;   // train closer than this = detected
 const int  DETECT_CONFIRM_READS = 2;    // consecutive hits required (filters noise)
 const unsigned long CLEAR_DELAY_MS = 3000;  // wait after train leaves before raising
-const long GATE_DOWN_STEPS     = 512;   // 2048 steps = 1 rev, so 512 = 90 degrees
-const int  GATE_DIRECTION      = 1;     // set to -1 if the gate moves the wrong way
-const unsigned int STEP_INTERVAL_US = 3000; // lower = faster (min ~2000)
-const unsigned long FLASH_MS   = 500;   // crossing light flash rate
-const bool USE_BUZZER          = true;
+const int  GATE_UP_ANGLE        = 90;   // servo angle with gate raised
+const int  GATE_DOWN_ANGLE      = 0;    // servo angle with gate lowered
+const unsigned long SWEEP_MS_PER_DEG = 15;  // gate speed: larger = slower
+const unsigned long FLASH_MS    = 500;  // crossing light flash rate
+const bool USE_BUZZER           = true;
 
 // ---------------- State ----------------
-long currentPos = 0;          // 0 = up, GATE_DOWN_STEPS = down
-long targetPos  = 0;
-int  phase      = 0;          // stepper coil phase 0..3
-unsigned long lastStepUs   = 0;
+Servo gate;
+int  currentAngle = GATE_UP_ANGLE;
+int  targetAngle  = GATE_UP_ANGLE;
+unsigned long lastSweepMs  = 0;
 unsigned long lastPingMs   = 0;
 unsigned long lastSeenMs   = 0;
 unsigned long lastFlashMs  = 0;
 bool flashState   = false;
 bool trainPresent = false;
 int  hitCount     = 0;
-
-// Full-step sequence for 28BYJ-48 via ULN2003 (2048 steps/rev)
-const byte STEP_SEQ[4][4] = {
-  {1, 1, 0, 0},
-  {0, 1, 1, 0},
-  {0, 0, 1, 1},
-  {1, 0, 0, 1}
-};
 
 void setup() {
   Serial.begin(9600);
@@ -64,9 +55,10 @@ void setup() {
   pinMode(LED_A_PIN, OUTPUT);
   pinMode(LED_B_PIN, OUTPUT);
   pinMode(BUZZER_PIN, OUTPUT);
-  for (int i = 0; i < 4; i++) pinMode(STEPPER_PINS[i], OUTPUT);
-  releaseMotor();
-  Serial.println(F("Crossing ready. Gate assumed UP."));
+
+  gate.write(GATE_UP_ANGLE);   // set position before attach to reduce power-on jump
+  gate.attach(SERVO_PIN);
+  Serial.println(F("Crossing ready. Gate UP."));
 }
 
 void loop() {
@@ -93,20 +85,24 @@ void loop() {
   // ---- 2. Decide where the gate should be ----
   if (trainPresent) {
     lastSeenMs = nowMs;
-    targetPos = GATE_DOWN_STEPS;
-  } else if (targetPos != 0 && nowMs - lastSeenMs >= CLEAR_DELAY_MS) {
-    targetPos = 0;
+    targetAngle = GATE_DOWN_ANGLE;
+  } else if (targetAngle != GATE_UP_ANGLE && nowMs - lastSeenMs >= CLEAR_DELAY_MS) {
+    targetAngle = GATE_UP_ANGLE;
     Serial.println(F("Clear delay done - raising gate"));
   }
 
-  // ---- 3. Move the stepper one step if it's time ----
-  updateStepper();
+  // ---- 3. Sweep the servo one degree at a time ----
+  if (currentAngle != targetAngle && nowMs - lastSweepMs >= SWEEP_MS_PER_DEG) {
+    lastSweepMs = nowMs;
+    currentAngle += (targetAngle > currentAngle) ? 1 : -1;
+    gate.write(currentAngle);
+  }
 
   // ---- 4. Lights and bell ----
-  bool active = (currentPos != 0 || targetPos != 0);
+  bool active = (currentAngle != GATE_UP_ANGLE || targetAngle != GATE_UP_ANGLE);
   updateLights(active, nowMs);
   if (USE_BUZZER) {
-    bool lowering = (targetPos > currentPos);
+    bool lowering = (targetAngle == GATE_DOWN_ANGLE && currentAngle != GATE_DOWN_ANGLE);
     digitalWrite(BUZZER_PIN, lowering && flashState ? HIGH : LOW);
   }
 }
@@ -118,28 +114,8 @@ int readDistanceCm() {
   digitalWrite(TRIG_PIN, HIGH);
   delayMicroseconds(10);
   digitalWrite(TRIG_PIN, LOW);
-  // 6000 us timeout ~ 1 m; keeps the stepper from stalling long
-  unsigned long us = pulseIn(ECHO_PIN, HIGH, 6000UL);
+  unsigned long us = pulseIn(ECHO_PIN, HIGH, 6000UL);  // ~1 m timeout
   return us / 58;
-}
-
-void updateStepper() {
-  if (currentPos == targetPos) {
-    releaseMotor();          // cut coil current when idle (keeps motor cool)
-    return;
-  }
-  unsigned long nowUs = micros();
-  if (nowUs - lastStepUs < STEP_INTERVAL_US) return;
-  lastStepUs = nowUs;
-
-  int dir = (targetPos > currentPos) ? 1 : -1;
-  currentPos += dir;
-  phase = (phase + dir * GATE_DIRECTION + 4) % 4;
-  for (int i = 0; i < 4; i++) digitalWrite(STEPPER_PINS[i], STEP_SEQ[phase][i]);
-}
-
-void releaseMotor() {
-  for (int i = 0; i < 4; i++) digitalWrite(STEPPER_PINS[i], LOW);
 }
 
 void updateLights(bool active, unsigned long nowMs) {
