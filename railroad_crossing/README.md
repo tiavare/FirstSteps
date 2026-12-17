@@ -5,6 +5,8 @@ and the gate rises a few seconds after the train has passed the sensor.
 
 ## Wiring
 
+![Wiring diagram](wiring.png)
+
 | Part | Part pin | Uno pin |
 |---|---|---|
 | HC-SR04 | VCC / GND | 5V / GND |

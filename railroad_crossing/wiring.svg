@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="920" viewBox="0 0 1400 920" font-family="Arial, Helvetica, sans-serif">
+  <rect width="1400" height="920" fill="#ffffff"/>
+  <text x="700" y="38" text-anchor="middle" font-size="26" font-weight="bold" fill="#222">Railroad Crossing Gate — Wiring</text>
+
+  <!-- ===== Arduino Uno ===== -->
+  <rect x="60" y="70" width="300" height="720" rx="14" fill="#1b6fa8" stroke="#0d3f63" stroke-width="3"/>
+  <text x="200" y="400" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">Elegoo</text>
+  <text x="200" y="436" text-anchor="middle" font-size="28" font-weight="bold" fill="#fff">Uno R3</text>
+  <rect x="45" y="160" width="40" height="70" fill="#c0c0c0" stroke="#555"/>
+  <text x="40" y="200" text-anchor="end" font-size="13" fill="#222">USB</text>
+  <g font-size="17" font-weight="bold" fill="#fff" text-anchor="end">
+    <text x="345" y="111">D7</text>
+    <text x="345" y="161">D6</text>
+    <text x="345" y="306">D9</text>
+    <text x="345" y="446">D4</text>
+    <text x="345" y="566">D5</text>
+    <text x="345" y="676">D3</text>
+    <text x="345" y="736">5V</text>
+    <text x="345" y="771">GND</text>
+  </g>
+  <g fill="#ffd54a" stroke="#333">
+    <rect x="354" y="99" width="12" height="12"/><rect x="354" y="149" width="12" height="12"/>
+    <rect x="354" y="294" width="12" height="12"/><rect x="354" y="434" width="12" height="12"/>
+    <rect x="354" y="554" width="12" height="12"/><rect x="354" y="664" width="12" height="12"/>
+    <rect x="354" y="724" width="12" height="12"/><rect x="354" y="759" width="12" height="12"/>
+  </g>
+
+  <!-- ===== Power rails ===== -->
+  <line x1="1270" y1="90" x2="1270" y2="730" stroke="#d32f2f" stroke-width="8"/>
+  <line x1="1320" y1="90" x2="1320" y2="765" stroke="#222" stroke-width="8"/>
+  <text x="1270" y="78" text-anchor="middle" font-size="16" font-weight="bold" fill="#d32f2f">+5V</text>
+  <text x="1320" y="78" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">GND</text>
+
+  <!-- Uno power to rails -->
+  <polyline points="366,730 1270,730" fill="none" stroke="#d32f2f" stroke-width="4"/>
+  <polyline points="366,765 1320,765" fill="none" stroke="#222" stroke-width="4"/>
+  <circle cx="1270" cy="730" r="7" fill="#d32f2f"/>
+  <circle cx="1320" cy="765" r="7" fill="#222"/>
+
+  <!-- ===== HC-SR04 ===== -->
+  <rect x="760" y="70" width="300" height="110" rx="6" fill="#2a78c2" stroke="#123" stroke-width="2"/>
+  <circle cx="850" cy="125" r="34" fill="#ccc" stroke="#555" stroke-width="3"/><circle cx="850" cy="125" r="20" fill="#666"/>
+  <circle cx="970" cy="125" r="34" fill="#ccc" stroke="#555" stroke-width="3"/><circle cx="970" cy="125" r="20" fill="#666"/>
+  <text x="910" y="64" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">HC-SR04 ultrasonic sensor</text>
+  <g font-size="13" fill="#fff" font-weight="bold">
+    <text x="766" y="110">Trig</text><text x="766" y="160">Echo</text>
+    <text x="1054" y="110" text-anchor="end">VCC</text><text x="1054" y="160" text-anchor="end">GND</text>
+  </g>
+  <polyline points="366,105 760,105" fill="none" stroke="#ff9800" stroke-width="4"/>
+  <polyline points="366,155 760,155" fill="none" stroke="#4caf50" stroke-width="4"/>
+  <polyline points="1060,105 1270,105" fill="none" stroke="#d32f2f" stroke-width="4"/>
+  <polyline points="1060,155 1320,155" fill="none" stroke="#222" stroke-width="4"/>
+  <circle cx="1270" cy="105" r="7" fill="#d32f2f"/><circle cx="1320" cy="155" r="7" fill="#222"/>
+  <text x="560" y="98" text-anchor="middle" font-size="14" fill="#444">D7 → Trig</text>
+  <text x="560" y="148" text-anchor="middle" font-size="14" fill="#444">D6 ← Echo</text>
+
+  <!-- ===== SG90 servo ===== -->
+  <rect x="800" y="260" width="200" height="90" rx="6" fill="#1565c0" stroke="#123" stroke-width="2"/>
+  <circle cx="960" cy="305" r="22" fill="#eee" stroke="#333" stroke-width="2"/>
+  <rect x="955" y="262" width="10" height="44" rx="4" fill="#fff" stroke="#333" stroke-width="2"/>
+  <text x="880" y="310" text-anchor="middle" font-size="18" font-weight="bold" fill="#fff">SG90</text>
+  <text x="880" y="228" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Servo (gate arm on horn)</text>
+  <polyline points="366,300 800,300" fill="none" stroke="#ff9800" stroke-width="4"/>
+  <text x="560" y="292" text-anchor="middle" font-size="14" fill="#444">D9 → orange (signal)</text>
+  <polyline points="1000,285 1270,285" fill="none" stroke="#d32f2f" stroke-width="4"/>
+  <polyline points="1000,330 1320,330" fill="none" stroke="#795548" stroke-width="4"/>
+  <circle cx="1270" cy="285" r="7" fill="#d32f2f"/><circle cx="1320" cy="330" r="7" fill="#222"/>
+  <text x="1135" y="278" text-anchor="middle" font-size="13" fill="#444">red (+5V)</text>
+  <text x="1135" y="350" text-anchor="middle" font-size="13" fill="#444">brown (GND)</text>
+
+  <!-- ===== LED A ===== -->
+  <text x="700" y="398" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Red LED A (crossing light)</text>
+  <polyline points="366,440 560,440" fill="none" stroke="#9c27b0" stroke-width="4"/>
+  <polyline points="560,440 575,425 595,455 615,425 635,455 655,425 670,440" fill="none" stroke="#333" stroke-width="3"/>
+  <text x="615" y="475" text-anchor="middle" font-size="13" fill="#444">220 Ω</text>
+  <polyline points="670,440 780,440" fill="none" stroke="#9c27b0" stroke-width="4"/>
+  <polygon points="780,415 780,465 825,440" fill="#e53935" stroke="#333" stroke-width="2"/>
+  <line x1="825" y1="415" x2="825" y2="465" stroke="#333" stroke-width="3"/>
+  <path d="M808,410 l14,-16 M818,416 l14,-16" stroke="#e53935" stroke-width="2"/>
+  <text x="770" y="485" text-anchor="middle" font-size="12" fill="#444">long leg (+)</text>
+  <text x="840" y="485" text-anchor="middle" font-size="12" fill="#444">short leg (−)</text>
+  <polyline points="825,440 1320,440" fill="none" stroke="#222" stroke-width="4"/>
+  <circle cx="1320" cy="440" r="7" fill="#222"/>
+
+  <!-- ===== LED B ===== -->
+  <text x="700" y="518" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Red LED B (crossing light)</text>
+  <polyline points="366,560 560,560" fill="none" stroke="#00acc1" stroke-width="4"/>
+  <polyline points="560,560 575,545 595,575 615,545 635,575 655,545 670,560" fill="none" stroke="#333" stroke-width="3"/>
+  <text x="615" y="595" text-anchor="middle" font-size="13" fill="#444">220 Ω</text>
+  <polyline points="670,560 780,560" fill="none" stroke="#00acc1" stroke-width="4"/>
+  <polygon points="780,535 780,585 825,560" fill="#e53935" stroke="#333" stroke-width="2"/>
+  <line x1="825" y1="535" x2="825" y2="585" stroke="#333" stroke-width="3"/>
+  <path d="M808,530 l14,-16 M818,536 l14,-16" stroke="#e53935" stroke-width="2"/>
+  <polyline points="825,560 1320,560" fill="none" stroke="#222" stroke-width="4"/>
+  <circle cx="1320" cy="560" r="7" fill="#222"/>
+
+  <!-- ===== Buzzer ===== -->
+  <text x="800" y="622" text-anchor="middle" font-size="16" font-weight="bold" fill="#222">Active buzzer (optional bell)</text>
+  <polyline points="366,670 765,670" fill="none" stroke="#fdd835" stroke-width="4"/>
+  <circle cx="800" cy="670" r="32" fill="#222" stroke="#000" stroke-width="2"/>
+  <circle cx="800" cy="670" r="6" fill="#555"/>
+  <text x="755" y="660" text-anchor="end" font-size="14" font-weight="bold" fill="#444">+</text>
+  <text x="845" y="660" font-size="14" font-weight="bold" fill="#444">−</text>
+  <polyline points="832,670 1320,670" fill="none" stroke="#222" stroke-width="4"/>
+  <circle cx="1320" cy="670" r="7" fill="#222"/>
+
+  <!-- ===== Notes ===== -->
+  <rect x="60" y="810" width="1280" height="90" rx="8" fill="#f5f5f5" stroke="#bbb"/>
+  <g font-size="15" fill="#333">
+    <text x="80" y="838">• All grounds connect together (GND rail). Dots mark connections; lines crossing without a dot are not connected.</text>
+    <text x="80" y="862">• If the board resets when the servo moves, power the servo from the kit's 5V power-supply module, grounds still joined.</text>
+    <text x="80" y="886">• Place the HC-SR04 beside the track, facing across it, before the crossing. Sketch: railroad_crossing.ino</text>
+  </g>
+</svg>
