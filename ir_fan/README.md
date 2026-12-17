@@ -85,3 +85,34 @@ To reverse the blade direction, swap the two motor wires (or swap HIGH/LOW in `s
 | Codes print but fan doesn't run | Shared GND between power module and Uno; L293D pin 8 has 5V; power module switched on. |
 | Fan runs but seems weak | Normal: the L293D drops about 2 V, so the motor gets about 3 V. Check `FAN_SPEED` is 255. |
 | Uno resets when fan starts | Motor is powered from the Uno 5V. Move L293D pin 8 to the power supply module. |
+
+## Alternative: PN2222 transistor instead of the L293D
+
+For on/off (and speed) control without reverse, one transistor and one diode
+can replace the L293D. This is a reference for that technique; the sketch
+above is written for the L293D.
+
+![PN2222 wiring diagram](wiring_pn2222.png)
+
+| Part | Connection |
+|---|---|
+| 1 kΩ resistor (brown-black-red) | Uno D5 → PN2222 base (B) |
+| PN2222 emitter (E) | GND |
+| PN2222 collector (C) | Motor − wire |
+| Motor + wire | Power supply module 5V |
+| 1N4007 diode | Across the motor: stripe end to motor + (5V), other end to motor − (collector) |
+| Power supply module GND | Uno GND |
+
+PN2222 pins, flat side facing you, legs down: **E B C** (left to right).
+
+Code change: only one pin is needed. Replace `setFan` with:
+
+```cpp
+const int FAN_PIN = 5;   // to the 1 kΩ resistor; pinMode(FAN_PIN, OUTPUT) in setup()
+
+void setFan(bool on) {
+  fanOn = on;
+  analogWrite(FAN_PIN, on ? FAN_SPEED : 0);
+  Serial.println(on ? F("Fan ON") : F("Fan OFF"));
+}
+```
