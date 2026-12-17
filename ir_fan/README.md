@@ -40,6 +40,11 @@ disturb the IR receiver.
 **Connect the power supply module's GND to the Uno's GND.** Without a shared
 ground the L293D will not respond.
 
+**Expect the fan to run a bit slower than on a direct 5V connection.** The
+L293D loses about 1.5–2.5 V across its outputs, so from a 5V supply the motor
+gets roughly 3 V. That is within the motor's 3–6 V rating, so it runs, just
+slower. This is normal and not a wiring fault.
+
 ## Setup
 
 1. Install the **IRremote** library (version 4.x): Arduino IDE > Tools > Manage Libraries > search "IRremote".
@@ -78,4 +83,5 @@ To reverse the blade direction, swap the two motor wires (or swap HIGH/LOW in `s
 |---|---|
 | Nothing in Serial Monitor | Receiver wiring; remote battery tab removed; the Uno's "L" LED should flicker when you press a button. |
 | Codes print but fan doesn't run | Shared GND between power module and Uno; L293D pin 8 has 5V; power module switched on. |
+| Fan runs but seems weak | Normal: the L293D drops about 2 V, so the motor gets about 3 V. Check `FAN_SPEED` is 255. |
 | Uno resets when fan starts | Motor is powered from the Uno 5V. Move L293D pin 8 to the power supply module. |
